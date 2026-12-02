@@ -1,0 +1,16 @@
+FOCUSFLOW LOCAL DEMO LOGIN
+
+No Supabase account or configuration is needed.
+
+1. Extract this ZIP.
+2. Open the FocusFlow_Multipage folder in VS Code.
+3. Run index.html with Live Server.
+4. Open Create account and register with your name, mobile number, and password.
+5. Login with the same mobile number and password.
+
+Important limitations:
+- This is a local browser demo for a hackathon prototype, not production authentication.
+- User records are stored in this browser's localStorage. They do not sync to another device or browser.
+- Clearing browser site data can remove the local account.
+- Do not use a real/reused password. For real users and secure multi-device login, a backend authentication service is required.
+- FocusFlow study tasks and progress continue to use the existing localStorage storage.
